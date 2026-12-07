@@ -2,7 +2,7 @@
 
 A third-person maze runner. Find the exit before the things living in the maze find you.
 
-**Play:** https://&lt;your-github-name&gt;.github.io/mazelo-demo/ (set once GitHub Pages is on)
+**Play:** https://aashish-thakur6.github.io/mazelo-demo/
 
 | Device | Controls |
 | --- | --- |
