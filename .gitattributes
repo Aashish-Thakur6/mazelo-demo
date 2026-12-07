@@ -1,0 +1,7 @@
+*.data binary
+*.wasm binary
+*.unityweb binary
+*.gz binary
+*.br binary
+*.png binary
+*.ico binary
