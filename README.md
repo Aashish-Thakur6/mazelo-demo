@@ -6,7 +6,7 @@ A third-person maze runner. Find the exit before the things living in the maze f
 
 | Device | Controls |
 | --- | --- |
-| Desktop (Chrome, Edge, Firefox, Safari) | WASD move · mouse look · Shift sprint · Space jump · click to capture the mouse |
+| Desktop (Chrome, Edge, Firefox, Safari) | Click to capture the mouse · WASD / arrows move · mouse look · Shift sprint · Space jump · C roll · H hint · Tab camera · Esc pause · gamepads work too |
 | Phone / tablet | Left thumb joystick (push to the edge to sprint) · drag right side to look · on-screen buttons |
 
 Use the fullscreen button under the game for the best experience. The first load downloads the game; later visits start from the browser cache.
